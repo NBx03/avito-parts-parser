@@ -33,5 +33,15 @@ TOP_N = 5
 # Таймаут одного запроса к Avito, секунды.
 REQUEST_TIMEOUT = 15
 
+# Заголовки запроса. Обычные заголовки браузера, никаких cookies и токенов:
+# на обход защиты они не влияют, Avito отвечает на них тем же кодом 429.
+HTTP_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "ru-RU,ru;q=0.9",
+}
+
 # Файл с результатом.
 OUTPUT_PATH = "result.xlsx"
