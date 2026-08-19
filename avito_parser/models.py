@@ -18,6 +18,8 @@ class Listing:
 
     Цена равна None, если она не указана или указана текстом («Договорная»).
     Состояние равно None, если в карточке выдачи оно не показано.
+    Поле sp_params — параметры товара из карточки, куда Avito выводит
+    OEM-номер; по нему проверяется совпадение с искомым артикулом.
     """
 
     item_id: str
@@ -26,6 +28,7 @@ class Listing:
     location: str
     condition: str | None
     url: str
+    sp_params: str = ""
 
 
 @dataclass(frozen=True)
