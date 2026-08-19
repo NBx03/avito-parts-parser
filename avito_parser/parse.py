@@ -20,7 +20,9 @@ PRICE_TEXT_SELECTOR = '[data-marker="item-price"]'
 LOCATION_SELECTOR = '[data-marker="item-location"]'
 PARAMS_SELECTOR = '[data-marker="item-sp-params"]'
 
-CONDITION_VALUES = ("Новое", "Б/у")
+CONDITION_NEW = "Новое"
+CONDITION_USED = "Б/у"
+CONDITION_VALUES = (CONDITION_NEW, CONDITION_USED)
 
 # Пробелы в цене — неразрывные, обычный и узкий.
 NON_DIGITS = re.compile(r"[^\d]")
